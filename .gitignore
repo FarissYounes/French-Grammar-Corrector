@@ -1,0 +1,4 @@
+# Virtual environment
+venv/
+# Ignore only the T5 model folder
+models/t5/
